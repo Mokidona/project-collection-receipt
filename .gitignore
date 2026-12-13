@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# local npm cache and logs used in this environment
+.npm-cache/
+.server.log
+.client.log
+
+# local database
+server/data/
+
+# uploaded images (keep the folder)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# environment
+.env
+.env.local
